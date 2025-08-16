@@ -1,0 +1,18 @@
+[tools]
+ruff = true
+bandit = true
+radon = true
+pip_audit = true
+coverage = true
+llm = true
+
+[gates]
+# fail the job if any of these exceed thresholds
+max_bandit_severity = "HIGH"     # NONE|LOW|MEDIUM|HIGH
+max_ruff_violations = 100
+min_coverage = 0                 # set to 60 or 80 if you want to enforce
+
+[review]
+max_inline_comments = 5          # how many per-PR inline comments to post
+inline_from = "ruff,bandit"      # comma list
+truncate_patch_chars = 12000

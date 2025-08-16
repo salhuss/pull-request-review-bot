@@ -3,4 +3,6 @@ pygithub
 radon
 ruff
 bandit
+pip-audit
 openai>=1.0.0
+tomli; python_version < "3.11"
