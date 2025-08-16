@@ -1,0 +1,6 @@
+requests
+pygithub
+radon
+ruff
+bandit
+openai>=1.0.0
